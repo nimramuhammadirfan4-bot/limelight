@@ -1,0 +1,196 @@
+h1{
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+ul{
+    text-align: center;
+}
+li{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    width: 50px;
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+.maincontainer{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+}
+.image1{
+    width: 100%;
+    height: 300px;
+}
+.image2{
+    width: 100%;
+    height: 300px;
+}
+.image3{
+    width: 100%;
+    height: 300px;
+}
+.image4{
+    width: 100%;
+    height: 300px;
+}
+.outerdiv{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    flex-wrap: wrap;
+}
+.picture1{
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+}
+.picture2{
+    width: 100%;
+    height: 400px;
+     border-radius: 10px;
+}
+.picture3{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture4{
+    width: 100%;
+    height: 400px;
+     border-radius: 10px;
+}
+.picture5{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture6{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture7{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture8{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture9{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture10{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+h1{
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+ul{
+    text-align: center;
+}
+li{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    width: 50px;
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+.maincontainer{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+}
+.image1{
+    width: 100%;
+    height: 300px;
+}
+.image2{
+    width: 100%;
+    height: 300px;
+}
+.image3{
+    width: 100%;
+    height: 300px;
+}
+.image4{
+    width: 100%;
+    height: 300px;
+}
+.outerdiv{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    flex-wrap: wrap;
+}
+.picture1{
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+}
+.picture2{
+    width: 100%;
+    height: 400px;
+     border-radius: 10px;
+}
+.picture3{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture4{
+    width: 100%;
+    height: 400px;
+     border-radius: 10px;
+}
+.picture5{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture6{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture7{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture8{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture9{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
+.picture10{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+}
